@@ -24,3 +24,23 @@
 |Cost|0|*|1|1|2|
 |User Interface|0|0|*|0|0|
 |Comfortable|0|1|0|*|1|
+
+### Ranking the objective in Decreasing value of Importance:-
+1.Safety
+
+2.Cost
+
+3.Comfortable
+
+4.User Interface
+
+### Based on the survey and Information collected by the various sources :-
+
+| Version 1.1 |
+|-----|
+|Design a product for physically challenged people which is safe to use , affordable,  portable, and work with less human interface.|
+
+### Identified Constraints By Client Survey :-
+1.Weight must be within the 5 kilograms.
+
+2.Cost of the machine be under Rs 6,000.
