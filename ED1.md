@@ -48,11 +48,11 @@ Obi has portion control settings, interchangeable spoons (both the spoons and th
 ## The direct solution for the divyangs which are available in market are like :- 
 1.Wheel chair:-  which can be manually used by the person who is supposed to ride it . And the person can automate the wheel chair by installing motor into it .
 
-2. Prosthetic Leg :-  A instrument which can be used by the persons which are unable to walk in their day to day life .  The prosthetic leg is a very good source for the locomotion .
+2.Prosthetic Leg :-  A instrument which can be used by the persons which are unable to walk in their day to day life .  The prosthetic leg is a very good source for the locomotion .
  
 3.Prosthetic Hand:-  A instrument which is used by the persons who lost their hand during physical injury . The use of the prosthetic hand made the life of the handicapped person easier to do their work like eating , drinking the liquids and grabbing the any substance . 
 
-4. Hearing Aid :- A instrument which is used by the deaf persons to hear the voice clearly . Many instrument came into existence in the market but this instrument made a drastic change in usage by deaf persons . This instrument is less cost compared to another handicapped helping devices. 
+4.Hearing Aid :- A instrument which is used by the deaf persons to hear the voice clearly . Many instrument came into existence in the market but this instrument made a drastic change in usage by deaf persons . This instrument is less cost compared to another handicapped helping devices. 
 
 
 # INFORMATION RELATED TO THE PROBLRMS OF PHYSICALLY DISABLED PEOPLES :-
@@ -89,7 +89,7 @@ Some may unknowingly experience additional injury in their lower extremities, an
 
 
 ## CASE STUDY OF HANDICAPPED REPORTS.
-		### - a case study published on 3rd Dec in on Quora by a handicapped person . 
+		 - a case study published on 3rd Dec in on Quora by a handicapped person . 
 1)    Physical barriers – When a building has steps, my wheelchair cannot access it and I am therefore disabled. However, when there is a ramp or lift I am enabled and not disabled.
 
 2)    Attitudinal barriers – When I roll up to a London bus, sometimes the driver seems overwhelmed at the need to press a button to activate the ramp. When their attitude is around my needs being an additional difficulty, I am disabled. However, when they are trained that the ramp is simple, it only takes 2 additional minutes and that I have an equal right to enter that bus, I am enabled and not disabled.
