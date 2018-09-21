@@ -68,8 +68,13 @@ Armed with this motory and sensory data, the team then programmed the prosthetic
 ## Mobile Software controlled prosthetic arm
 ![concept 4](https://user-images.githubusercontent.com/42349161/45865034-cb1b2580-bd99-11e8-8b04-f26a49d38f41.PNG) 
 
+The "mind control" is enabled by connecting a patient's nerves to the socket, with a special Bluetooth bracelet to receive the signals. It takes three surgeries to make it happen, though, including one to insert the a metal rod into a patient's bone marrow, one to implant the piece that will eventually connect the robot arm, and a third -- performed by a specialized plastic surgeon -- to connect all the nerves that used to control the patient's hand muscles to the upper arm stump. This amplifies the neural signals, which helps when the patient is healed and imagines opening and closing their hand 
+
 # Concept 5
 ## Robotic Forearm
+![concept 5](https://user-images.githubusercontent.com/42349161/45867980-4b458900-bda2-11e8-8685-c62a6d61e189.PNG)
+
+The prosthetic hand  mimics the appearance of a natural human hand, affecting the acceptance of the prosthesis by an amputee.It has power grip strength.It  is capable of scaling based on user driven dimensions.
 
 
 
