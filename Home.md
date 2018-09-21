@@ -1,8 +1,8 @@
-Task 2.1: For the chosen need statement, write the problem definition 
+# Task 2.1: For the chosen need statement, write the problem definition 
 
 Design a device that can aid amputee to perform tasks like grabbing the objects, lifting and moving the objects. The device is targeted to help people irrespective of age. Designed device should be safe to use, affordable with less human interface. Device should not cost more than Rs 6,000 and should not weigh more than 5 kilograms 
 
-Task 2.2: Write Use case diagram to represent the above system.
+# Task 2.2: Write Use case diagram to represent the above system.
 
 Device -->  1. Grab the object      
             2. Hold the object               -->    Movements.
