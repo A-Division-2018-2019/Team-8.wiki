@@ -45,5 +45,76 @@ Obi is a robot designed to help disabled people feed themselves with less assist
 Obi has portion control settings, interchangeable spoons (both the spoons and the bowls are dishwasher- and microwave-safe), and a spill-proof surface for easy clean up. The robotic arm is highly agile; it can scrape the sides of bowls and adjust itself depending on the type and amount of food it picks up, as well as detect collisions.
 
 
+## The direct solution for the divyangs which are available in market are like :- 
+### 1.Wheel chair:-  which can be manually used by the person who is supposed to ride it . And the person can automate the wheel chair by installing motor into it .
+
+### 2. Prosthetic Leg :-  A instrument which can be used by the persons which are unable to walk in their day to day life .  The prosthetic leg is a very good source for the locomotion .
+ 
+### 3.Prosthetic Hand:-  A instrument which is used by the persons who lost their hand during physical injury . The use of the prosthetic hand made the life of the handicapped person easier to do their work like eating , drinking the liquids and grabbing the any substance . 
+
+### 4. Hearing Aid :- A instrument which is used by the deaf persons to hear the voice clearly . Many instrument came into existence in the market but this instrument made a drastic change in usage by deaf persons . This instrument is less cost compared to another handicapped helping devices. 
+
+
+# INFORMATION RELATED TO THE PROBLRMS OF PHYSICALLY DISABLED PEOPLES :-
+
+
+## ARTICLE ABOUT THE HANDICAPED PEOPLES .
+			### -An article in sanjevaani newspaper 3,Dec 2017.
+
+Physically handicapped people  assuming little or no use of legs or feet, particularly, since paraplegia springs to mind very often have difficulties rising from bed, getting into their chair, dressing below the waist, moving from chair to toilet and back (and wiping themselves before returning), reaching for any items on or above standard-height vanities and kitchen cabinets and above centerline in refrigerators, finding and using common furniture such as couches and recliners, getting through house doors (especially closing doors behind them), getting from door to parking lot over curbs, getting from chair to vehicle (sometimes riding in their own chair in a specially-equipped van), driving, exiting their vehicle (usually but not always made easier by a rear-exit ramp), getting from parking lot into many institutions or places of business over curbs and up steps and over thresholds, reaching over standard-height counters, reaching higher grocery-store shelves and cooler cases, fueling their vehicles at self-serve stations, getting around in narrow business aisles (especially when "normally-abled" people have parked their shopping carts in the middle of the aisle and are jabbering to someone on a cellphone), traveling by any form of mass transit (bus, train, airplane), passing through metal detectors, and traversing any sort of staircases or (even short) vertical blockades (curbs, steps, et al) in general, using public restrooms, eating in bench-only or counter-only diners, using any sort of conventional weighing scales, traveling on any unpaved surface (sand, gravel, grass, dirt, mud, etc).
+
+They may have difficulties with keeping their lower extremities warm enough in very cold weather. They may experience bedsores and DVT from so much time spent in their chairs. Most will never be able to ride horseback or on a motorcycle or ATV or snowmobile or bicycle. A great many will never be able to swim any significant distance. Cattle guards and barred road or sidewalk grates may be impassible to a person in a chair.
+
+Some may unknowingly experience additional injury in their lower extremities, and - if allergic - could die from a bee sting or insect bite without ever even knowing that it had happened. A paraplegic person with complete below-the-waist neuropathy and also with clotting issues (not uncommon) may bleed to death in their chair without ever knowing that their skin has been broken. Their blood volume and pressure may be more sensitive to slight changes, and they may be more difficult to dose accurately with pharmaceuticals.
+
+
+
+## COMMON  PROBLEM  WHICH  FACED BY THE DIVYANGS . 
+
+### Specific to nature of disability. Following are few may applicable generally to all;
+1.	indifference shown by others
+
+2.	Takes more time in performing tasks than normal people
+
+3.	Absence of adequate infrastructure
+
+4.	Dependency for movements. In India getting a driving license is not that easy
+
+5.	Additional costs
+
+6.	Emotional disturbances. Most occasions it get hidden and not expressed.
+
+
+                   
+
+
+## CASE STUDY OF HANDICAPPED REPORTS.
+		### - a case study published on 3rd Dec in on Quora by a handicapped person . 
+1)    Physical barriers – When a building has steps, my wheelchair cannot access it and I am therefore disabled. However, when there is a ramp or lift I am enabled and not disabled.
+
+2)    Attitudinal barriers – When I roll up to a London bus, sometimes the driver seems overwhelmed at the need to press a button to activate the ramp. When their attitude is around my needs being an additional difficulty, I am disabled. However, when they are trained that the ramp is simple, it only takes 2 additional minutes and that I have an equal right to enter that bus, I am enabled and not disabled.
+
+3)    Organisational barriers – If I apply for a job, a test is part of the recruitment process and I require additional time to write; I would ask if this is ok. If an employer refused to make these ‘reasonable adjustments’ (as part of the Disability Discrimination Act) I would be disabled. If they would allow for my needs, enable me to illustrate my ability to do the job well and choose me as the best candidate; I am enabled and not disabled.
+Unfortunately, many of these barriers still exist and ‘disable’ people everyday:
+•	In 2009 47% of disabled people who privately rent their homes are obliged to live in accommodation that is not adapted for their needs
+
+•	23 per cent of disabled people have no qualifications, compared with 9 per cent of non-disabled people
+
+•	40% believe that their choice of subjects or courses was restricted because of the attitude of teaching staff or because of inaccessible premises
+
+•	Employment rate for INDIA disabled adults of working age is around 50%, 25% less than the overall working age population
+
+•	Disabled people are twice as likely to live in relative poverty as non-disabled people
+
+•	There are 277,000 adults supported by Local Authorities in institutional care (24 hour monitoring, nursing support and sharing the service with other disabled people) in England
+
+•	44% of disabled people have missed social events or family gatherings because of barriers related to their impairment
+
+•	55% of disabled people felt they are unable to engage in hobbies or pastimes as often as they would like because of barriers linked to their impairment
+
+•	42% of disabled people said that they have been unable to go on holiday as often as they would like because of barriers linked to their impairment .Even if public transport is accessible (most still isn’t), disabled people are almost twice as likely as non-disabled people to say that they are fearful of travelling on it.
+
+
+
  
 
