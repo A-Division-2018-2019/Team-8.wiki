@@ -40,6 +40,10 @@ Design a device that can aid amputee to perform tasks like grabbing the objects,
 |2.Power|Electricity|Inverter|Battery|Solar|
 |3.Movements|Lifting|Grabing|Tilting the object|-|
 
+# In the above table draw the selection path showing the conceptsDraw the four conceptual models below.
+
+# Concept 1
+
 
 
 
