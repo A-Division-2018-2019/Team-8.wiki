@@ -29,17 +29,20 @@ The electromagnetic (telecoil) mode is usually more effective than the acoustic 
  According to ijret In the paper on “Voice Operated Intelligent Wheelchair” ,Matlab software is used for input signal processing and that signal is given to the ARM Processor LPC2138 which is used to control the movement of wheel chair by controlling the DC motors. Input to Matlab is provided with the help of headphone according to input signal, controller will decide the operations of two DC motors. In the paper on “Voice operated Speed Control of Wheel Chair for Physically Challenged Using Arduino” input is provided to the Arduino which is used to control the motion of wheel chair with the help of voice command . A switch is used to switch between the input methods. The Arduino controls the movement of wheel chair based on the input signal received from any one of input methods. For movement of wheel chair two DC motors are used.
 
 ## 5.Deka Bionic Arm.
+![deka bionic arm](https://user-images.githubusercontent.com/42349161/45879759-4c3ae280-bdc3-11e8-9ad6-60c370c7181b.PNG)
 
 The prosthetic arm, which was created by Segway inventor Dean Kamen, could be controlled through its user's thoughts and is capable of performing complex functions.
 The mind-controlled prosthetic, called the DEKA Arm, can detect up to 10 movements and is the same size and weight as a natural human arm, according to a statement from the FDA first spotted by Bloomberg.
 The DEKA Arm detects electrical activity caused by the contraction of muscles close to where the prosthesis is attached. Those electrical signals are then sent to a computer processor in the DEKA Arm, which triggers a specific movement.
 
 ## 6.Button hook and zip pull.
+![zip pull](https://user-images.githubusercontent.com/42349161/45880312-231b5180-bdc5-11e8-8659-8e66e7128c74.PNG)
 
 A button hook usually consists of a thick handle and a wire loop. The wire loop is pushed through the button hole and looped over the button, then pulled back through the button hole to fasten. Button hooks can be difficult to use at first and need practice to use effectively, especially with one hand. It may help if the edges of the garment can be held steady, and if the buttonhole is on your relatively more able side. As an alternative, you may wish to consider adapting some of your clothing with different fastenings to make it quicker and easier to fasten.
 A zip pull is a clip-on ring or piece of cord with a hook at one end and a tab at the other to assist with fastening zips. These can be useful if you have difficulty gripping a standard zip tag, or difficulty reaching a zip.
 
 ## 7.OBI Robot.
+![obi robot](https://user-images.githubusercontent.com/42349161/45879803-72608280-bdc3-11e8-9e3c-14397250629f.PNG)
 
 Obi is a robot designed to help disabled people feed themselves with less assistance. Created by the robotics firm Design, Obi features four separate bowls for food and a robotic arm with a spoon that can learn the delivery location after being shown once by a caregiver.
 Obi has portion control settings, interchangeable spoons (both the spoons and the bowls are dishwasher- and microwave-safe), and a spill-proof surface for easy clean up. The robotic arm is highly agile; it can scrape the sides of bowls and adjust itself depending on the type and amount of food it picks up, as well as detect collisions.
