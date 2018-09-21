@@ -11,7 +11,7 @@ Myoelectric prostheses generally respond to the respective muscle signals of the
 
 Physically challenged persons may not be able to steer their wheelchair conveniently with the available assistive technologies. Though there are many methods available in recent times to enable their motility, they require efficient and precise control which is most of the times not possible. In recent times there are various control systems that are developed and under developing stage especially for people with various disorders and disabilities. In this project each eye will be having IR transmitter and receiver. Transmitter IR will transmit the light over iris and reflected light will received by IR receiver. Depending upon the intensity of reflected light falling on the receiver, the controller will be understand the user intention of wheelchair movement. Now controller will take the decision of moving forward, left or right as long as IR receiver receives the directions information from the user. DC motors are used to apply torque to the individual wheels so that direction control can be ensured. This system enables the patient to have command over the chair, its direction of movement and the system will also will also sense and alarm the user about the obstacles in the path to avoid any severe consequences the accelerometer monitors the inclination of the wheelchair. This wheelchair helps the patient to move in environments with ramps and doorways of little space by establishing communication between human eye iris and IR sensor.  self-propelled manual wheelchair incorporates a frame, seat, one or two footplates (footrests) and four wheels: usually two caster wheels at the front and two large wheels at the back. There will generally also be a separate seat cushion. The larger rear wheels usually have push-rims of slightly smaller diameter projecting just beyond the tyres; these allow the user to  the chair by pushing on them without requiring them to grasp the tyres. Manual wheelchairs generally have brakes that bear on the tyres of the rear wheels, however these are solely a parking brake and in-motion braking is provided by the user's palms bearing directly on the push-rims. As this causes friction and heat build-up, particularly on long downslopes, many wheelchair users will choose to wear padded wheelchair gloves. Manual wheelchairs often have two push handles at the upper rear of the frame to allow for manual propulsion by a second person, however many active wheelchair users will remove these to prevent unwanted pushing from people who believe they are being helpful.
 
-## Hearing Aid 
+## 3. Hearing Aid 
 
 ![hearing aid](https://user-images.githubusercontent.com/42349161/45869424-0f142780-bda6-11e8-956e-87338bac4d15.PNG)
 
@@ -26,7 +26,24 @@ The electromagnetic (telecoil) mode is usually more effective than the acoustic 
 ## 4.Voice Controlled Wheel Chair For Physically Disabled People
 ![voice wheel chair](https://user-images.githubusercontent.com/42349161/45869453-205d3400-bda6-11e8-8c47-51381ebf9a0a.PNG) 
 
- According to ijret In the paper on “Voice Operated Intelligent Wheelchair” ,Matlab software is used for input signal processing and that signal is given to the ARM Processor LPC2138 which is used to control the movement of wheel chair by controlling the DC motors. Input to Matlab is provided with the help of headphone according to input signal, controller will decide the operations of two DC motors. In the paper on “Voice operated Speed Control of Wheel Chair for Physically Challenged Using Arduino” input is provided to the Arduino which is used to control the motion of wheel chair with the help of voice command . A switch is used to switch between the input methods. The Arduino controls the movement of wheel chair based on the input signal received from any one of input methods. For movement of wheel chair two DC motors are used
+ According to ijret In the paper on “Voice Operated Intelligent Wheelchair” ,Matlab software is used for input signal processing and that signal is given to the ARM Processor LPC2138 which is used to control the movement of wheel chair by controlling the DC motors. Input to Matlab is provided with the help of headphone according to input signal, controller will decide the operations of two DC motors. In the paper on “Voice operated Speed Control of Wheel Chair for Physically Challenged Using Arduino” input is provided to the Arduino which is used to control the motion of wheel chair with the help of voice command . A switch is used to switch between the input methods. The Arduino controls the movement of wheel chair based on the input signal received from any one of input methods. For movement of wheel chair two DC motors are used.
+
+## 5.Deka Bionic Arm.
+
+The prosthetic arm, which was created by Segway inventor Dean Kamen, could be controlled through its user's thoughts and is capable of performing complex functions.
+The mind-controlled prosthetic, called the DEKA Arm, can detect up to 10 movements and is the same size and weight as a natural human arm, according to a statement from the FDA first spotted by Bloomberg.
+The DEKA Arm detects electrical activity caused by the contraction of muscles close to where the prosthesis is attached. Those electrical signals are then sent to a computer processor in the DEKA Arm, which triggers a specific movement.
+
+## 6.Button hook and zip pull.
+
+A button hook usually consists of a thick handle and a wire loop. The wire loop is pushed through the button hole and looped over the button, then pulled back through the button hole to fasten. Button hooks can be difficult to use at first and need practice to use effectively, especially with one hand. It may help if the edges of the garment can be held steady, and if the buttonhole is on your relatively more able side. As an alternative, you may wish to consider adapting some of your clothing with different fastenings to make it quicker and easier to fasten.
+A zip pull is a clip-on ring or piece of cord with a hook at one end and a tab at the other to assist with fastening zips. These can be useful if you have difficulty gripping a standard zip tag, or difficulty reaching a zip.
+
+## 7.OBI Robot.
+
+Obi is a robot designed to help disabled people feed themselves with less assistance. Created by the robotics firm Design, Obi features four separate bowls for food and a robotic arm with a spoon that can learn the delivery location after being shown once by a caregiver.
+Obi has portion control settings, interchangeable spoons (both the spoons and the bowls are dishwasher- and microwave-safe), and a spill-proof surface for easy clean up. The robotic arm is highly agile; it can scrape the sides of bowls and adjust itself depending on the type and amount of food it picks up, as well as detect collisions.
+
 
  
 
