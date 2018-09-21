@@ -44,3 +44,21 @@
 1.Weight must be within the 5 kilograms.
 
 2.Cost of the machine be under Rs 6,000.
+
+|Version1.2:-|
+|-----|
+|Design a product for physically challenged people which is safe to use, affordable,  portable, and work with less human interface, the weight must be within the 5 kilograms. And cost of the machine be under Rs 6,000.|
+
+### Identified functions :-
+
+1. Lifting the objects.
+
+2. Holding the objects.
+
+3. Tilting the object with the desired angles.
+
+|Problem Definition|
+|-----|
+|Design a device that can aid amputee to perform tasks like grabbing the objects, lifting and moving the objects. The device is targeted to help people irrespective of age. Designed device should be safe to use, affordable with less human interface. Device should not cost more than Rs 6,000 and should not weigh more than 5 kilograms|
+
+
