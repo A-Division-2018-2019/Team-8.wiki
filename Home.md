@@ -26,3 +26,6 @@ Design a device that can aid amputee to perform tasks like grabbing the objects,
 |2.Signals| 	2.Lifting|
 |3.Tilting angles|	3.Tilting|
 
+# Black Box Representation
+
+
