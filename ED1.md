@@ -46,20 +46,20 @@ Obi has portion control settings, interchangeable spoons (both the spoons and th
 
 
 ## The direct solution for the divyangs which are available in market are like :- 
-### 1.Wheel chair:-  which can be manually used by the person who is supposed to ride it . And the person can automate the wheel chair by installing motor into it .
+1.Wheel chair:-  which can be manually used by the person who is supposed to ride it . And the person can automate the wheel chair by installing motor into it .
 
-### 2. Prosthetic Leg :-  A instrument which can be used by the persons which are unable to walk in their day to day life .  The prosthetic leg is a very good source for the locomotion .
+2. Prosthetic Leg :-  A instrument which can be used by the persons which are unable to walk in their day to day life .  The prosthetic leg is a very good source for the locomotion .
  
-### 3.Prosthetic Hand:-  A instrument which is used by the persons who lost their hand during physical injury . The use of the prosthetic hand made the life of the handicapped person easier to do their work like eating , drinking the liquids and grabbing the any substance . 
+3.Prosthetic Hand:-  A instrument which is used by the persons who lost their hand during physical injury . The use of the prosthetic hand made the life of the handicapped person easier to do their work like eating , drinking the liquids and grabbing the any substance . 
 
-### 4. Hearing Aid :- A instrument which is used by the deaf persons to hear the voice clearly . Many instrument came into existence in the market but this instrument made a drastic change in usage by deaf persons . This instrument is less cost compared to another handicapped helping devices. 
+4. Hearing Aid :- A instrument which is used by the deaf persons to hear the voice clearly . Many instrument came into existence in the market but this instrument made a drastic change in usage by deaf persons . This instrument is less cost compared to another handicapped helping devices. 
 
 
 # INFORMATION RELATED TO THE PROBLRMS OF PHYSICALLY DISABLED PEOPLES :-
 
 
 ## ARTICLE ABOUT THE HANDICAPED PEOPLES .
-			### -An article in sanjevaani newspaper 3,Dec 2017.
+			 -An article in sanjevaani newspaper 3,Dec 2017.
 
 Physically handicapped people  assuming little or no use of legs or feet, particularly, since paraplegia springs to mind very often have difficulties rising from bed, getting into their chair, dressing below the waist, moving from chair to toilet and back (and wiping themselves before returning), reaching for any items on or above standard-height vanities and kitchen cabinets and above centerline in refrigerators, finding and using common furniture such as couches and recliners, getting through house doors (especially closing doors behind them), getting from door to parking lot over curbs, getting from chair to vehicle (sometimes riding in their own chair in a specially-equipped van), driving, exiting their vehicle (usually but not always made easier by a rear-exit ramp), getting from parking lot into many institutions or places of business over curbs and up steps and over thresholds, reaching over standard-height counters, reaching higher grocery-store shelves and cooler cases, fueling their vehicles at self-serve stations, getting around in narrow business aisles (especially when "normally-abled" people have parked their shopping carts in the middle of the aisle and are jabbering to someone on a cellphone), traveling by any form of mass transit (bus, train, airplane), passing through metal detectors, and traversing any sort of staircases or (even short) vertical blockades (curbs, steps, et al) in general, using public restrooms, eating in bench-only or counter-only diners, using any sort of conventional weighing scales, traveling on any unpaved surface (sand, gravel, grass, dirt, mud, etc).
 
