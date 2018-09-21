@@ -56,7 +56,7 @@ The functionality of a prosthetic device for the upper limb may be increased by 
 It is capable of gripping a variety of differently shaped objects. The prosthetic hand also mimics the movement of the human hand to a satisfactory degree. The hand is capable of lifting 250 g with the cylindrical grip. The grip strength can be further improved.The hand is capable of lifting suitable weights for eating and drinking purposes and is able to carry loads up to 500 g as per the initial specifications.The purpose of this research was to design and build of myo-electrically controlled prosthetic hand that is capable of using an adaptive grip to grasp different shaped objects. The hand needs to have individually actuated fingers and wrist capable of rotation. 
 
 # Concept 3
-Mind Controlled Prosthetic Arm
+## Mind Controlled Prosthetic Arm
 ![concept 3](https://user-images.githubusercontent.com/42349161/45865016-bc347300-bd99-11e8-8774-73ef30e730c6.PNG) 
 
 
@@ -64,8 +64,8 @@ Engineers from Kyoto’s Advanced Telecommunications Research Institute have dem
 Armed with this motory and sensory data, the team then programmed the prosthetic arm to move its fingers depending on which part of the brain was lighting up. They wired the prosthetic up to the electrodes in the patient's brain and instructed him to think about moving each of his fingers, finding that the electrical signals were enough to trigger the movement of the corresponding prosthetic fingers.
 
 
-#Concept 4
-Mobile Software controlled prosthetic arm
+# Concept 4
+## Mobile Software controlled prosthetic arm
 ![concept 4](https://user-images.githubusercontent.com/42349161/45865034-cb1b2580-bd99-11e8-8b04-f26a49d38f41.PNG) 
 
 
