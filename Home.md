@@ -43,6 +43,31 @@ Design a device that can aid amputee to perform tasks like grabbing the objects,
 # In the above table draw the selection path showing the conceptsDraw the four conceptual models below.
 
 # Concept 1
+## prosthetic wrist
+![concept 1](https://user-images.githubusercontent.com/42349161/45864964-9313e280-bd99-11e8-8c0f-805a047fb7e2.PNG) 
+
+The functionality of a prosthetic device for the upper limb may be increased by incorporation of an additional degree of freedom. A prosthetic wrist joint with flexion and extension allows the manipulation of objects in different ways. Reaching for objects or other dynamic movements is essential in the activities of daily living for all amputees. The range of motion of the upper limb is influenced in a physiological manner by the addition of such a degree of freedom.
+
+# Concept 2
+## Myo Electronic Prosthetic Arm
+![concept 2](https://user-images.githubusercontent.com/42349161/45864992-a9ba3980-bd99-11e8-9d11-42709ac3d61a.PNG) 
+
+
+It is capable of gripping a variety of differently shaped objects. The prosthetic hand also mimics the movement of the human hand to a satisfactory degree. The hand is capable of lifting 250 g with the cylindrical grip. The grip strength can be further improved.The hand is capable of lifting suitable weights for eating and drinking purposes and is able to carry loads up to 500 g as per the initial specifications.The purpose of this research was to design and build of myo-electrically controlled prosthetic hand that is capable of using an adaptive grip to grasp different shaped objects. The hand needs to have individually actuated fingers and wrist capable of rotation. 
+
+# Concept 3
+Mind Controlled Prosthetic Arm
+![concept 3](https://user-images.githubusercontent.com/42349161/45865016-bc347300-bd99-11e8-8774-73ef30e730c6.PNG) 
+
+
+Engineers from Kyoto’s Advanced Telecommunications Research Institute have demonstrated how people can be taught to control a third robotic arm with their brains, even using the limb to multitask. As described in a paper published in the journal Science Robotics today, eight of 15 test subjects were able to successfully balance a ball on a board with their hands, while grabbing a water bottle with a brain-controlled robot arm.
+Armed with this motory and sensory data, the team then programmed the prosthetic arm to move its fingers depending on which part of the brain was lighting up. They wired the prosthetic up to the electrodes in the patient's brain and instructed him to think about moving each of his fingers, finding that the electrical signals were enough to trigger the movement of the corresponding prosthetic fingers.
+
+
+#Concept 4
+Mobile Software controlled prosthetic arm
+![concept 4](https://user-images.githubusercontent.com/42349161/45865034-cb1b2580-bd99-11e8-8b04-f26a49d38f41.PNG) 
+
 
 
 
