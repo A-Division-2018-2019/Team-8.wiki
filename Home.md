@@ -31,6 +31,12 @@ Design a device that can aid amputee to perform tasks like grabbing the objects,
 
 # Glass Box Representation
 
+![glass box](https://user-images.githubusercontent.com/42349161/45861517-98b5fc00-bd8a-11e8-9959-cf3a8942eab9.PNG)
+
+# Complete the morphological chart by exploring the other alternative means of achieving the subfunctions
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|Mean 5|
+|------|------|------|-----|-----|-----|
+
 
 
 
