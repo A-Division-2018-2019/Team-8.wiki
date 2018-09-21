@@ -3,6 +3,7 @@
 Design a device that can aid amputee to perform tasks like grabbing the objects, lifting and moving the objects. The device is targeted to help people irrespective of age. Designed device should be safe to use, affordable with less human interface. Device should not cost more than Rs 6,000 and should not weigh more than 5 kilograms 
 
 # Task 2.2: Write Use case diagram to represent the above system.
+![1](https://user-images.githubusercontent.com/42349161/45860090-0c540b00-bd83-11e8-9629-d5c20f94e02e.PNG)
 
 Device -->  1. Grab the object      
             2. Hold the object               -->    Movements.
