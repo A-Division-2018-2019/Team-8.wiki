@@ -79,6 +79,7 @@ The prosthetic hand  mimics the appearance of a natural human hand, affecting th
 
 # concept 6
 ## 
+![concept 6](https://user-images.githubusercontent.com/42836600/45918156-5383ee00-bea0-11e8-93a1-38e6c4ab6fcf.PNG)
 
 
 
