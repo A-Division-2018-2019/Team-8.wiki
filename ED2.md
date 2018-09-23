@@ -13,7 +13,7 @@ Design a device that can aid amputee to perform tasks like grabbing the objects,
 |2.Lifting the object| Machine read the given command|
 | | Machine grab the object|
 | |Machine lift the object in particular direction |
-|3.Tilting the object|Analysing the command| 
+|3.Tilting the object|Read the command| 
 | |Machine grab the object|
 | |Machine read the desired angle|
 | |Machine lift the object and later on it tilt it to the desired angle |
