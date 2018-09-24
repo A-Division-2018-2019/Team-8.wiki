@@ -4,8 +4,8 @@
 |-----|-----|-----|-----|-----|
 |Safety|0|Datum|0|0|
 |Cost|++|Datum|+|--|
-|User interface|+|++|Datum|--|
+|User interface|+|Datum|++|--|
 |comfortable|-|Datum|++|+|
-|+ score|4|Datum|28|15|
-|-score|24|Datum|0|19|
-|Total|-14|Datum|28|-4|
+|+ score|4|Datum|4|1|
+|-score|1|Datum|0|4|
+|Total|3|Datum|4|-3|
