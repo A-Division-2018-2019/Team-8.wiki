@@ -6,4 +6,7 @@
 |Ease of use|--|Datum|+|++|
 |Cost|++|Datum|+|--|
 |portability|--|Datum|++|0|
-|Use
+|Use of parts|+|++|Datum|--|
+|+ score|10|Datum|28|15|
+|-score|24|Datum|0|19|
+|Total|-14|Datum|28|-5|
