@@ -80,6 +80,7 @@ The prosthetic hand  mimics the appearance of a natural human hand, affecting th
 # Concept 6
 ## Bluetooth Controlled Prosthetic Wrist
 ![concept 6](https://user-images.githubusercontent.com/42836600/45918156-5383ee00-bea0-11e8-93a1-38e6c4ab6fcf.PNG)
+
 As shown above this prostetic wrist can grab the things easly and can even use them.The prosthetic wrist can tilt the object after grabbing . 
 
 
