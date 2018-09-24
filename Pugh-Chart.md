@@ -5,7 +5,7 @@
 |Safety|0|Datum|0|0|
 |Cost|++|Datum|+|--|
 |User interface|+|++|Datum|--|
-|comfortable|
+|comfortable|-|Datum|++|+|
 |+ score|10|Datum|28|15|
 |-score|24|Datum|0|19|
 |Total|-14|Datum|28|-4|
