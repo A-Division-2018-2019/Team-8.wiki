@@ -6,6 +6,6 @@
 |Cost|++|Datum|+|--|
 |User interface|+|++|Datum|--|
 |comfortable|-|Datum|++|+|
-|+ score|6|Datum|28|15|
+|+ score|4|Datum|28|15|
 |-score|24|Datum|0|19|
 |Total|-14|Datum|28|-4|
