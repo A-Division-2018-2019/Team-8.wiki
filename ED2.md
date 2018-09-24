@@ -27,6 +27,7 @@ Design a device that can aid amputee to perform tasks like grabbing the objects,
 |3.Tilting angles|	3.Tilting|
 
 # Black Box Representation
+![black](https://user-images.githubusercontent.com/42349161/45936954-c0e76a00-bfd9-11e8-8c77-cf9498bc9473.PNG)
 
 
 # Glass Box Representation
