@@ -1,0 +1,3 @@
+# Abstract About The Project
+
+The device helps in grasping some objects like bottles , tin , ball and other light weight objects . The device can be used by divyangs facing the arm disability . It is made up of acrylic sheets and uses a DC motor which enables the movement of fingers .There is a string attached to each of the fingers and they are connected to the DC motor . As the motor rotates it pulls the finger and grasps the object.
